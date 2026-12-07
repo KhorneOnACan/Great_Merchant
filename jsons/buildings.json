@@ -1,0 +1,22 @@
+[
+    {
+    "name": "Diamond Hands",
+    "uniqueTo": "Sons of Jay",
+    "replaces": "Palace",
+    "cost": 0,
+    "production": 3,
+    "gold": 3,
+    "science": 3,
+    "culture": 1,
+    "cityStrength": 2.5,
+    "uniques": [
+        //Unique building
+        "Only available <in [Capital] cities>",
+        //"Destroyed when the city is captured",
+        //"Unsellable",
+        "Indicates the capital city",
+        "Destroyed when the city is captured <hidden from users>",
+        "Provides 1 extra copy of each improved luxury resource near this City",
+    ]
+},
+]
