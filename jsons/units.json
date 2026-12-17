@@ -1,8 +1,8 @@
 [
     {
-    "name": "Jay Merchant",
+    "name": "Sahel Merchant",
     "replaces": "Great Merchant",
-    "uniqueTo": "Sons of Jay",
+    "uniqueTo": "Mali Empire",
     "unitType": "Civilian",
     "uniques": [
         "Can undertake a trade mission with City-State, giving a large sum of gold and [40] Influence",
@@ -10,7 +10,24 @@
         "Is part of Great Person group [Great Person]",
         "[This Unit] gets a name from the [Merchant] group",
         "Great Person - [Gold]", "Unbuildable", "Uncapturable",
-        "Is part of Great Person group [Jay Stonks]"],
+        "Is part of Great Person group [Mali Merchant]"],
     "movement": 2
-},
+    },
+    {
+		"name": "Sofa",
+        "replaces": "Composite Bowman",
+        "uniqueTo": "Mali Empire",
+		"unitType": "Archery",
+        "uniques": [
+            "[Target Unit] gains the [Makimba Poison] status for [2] turn(s)"
+        ],
+		"movement": 2,
+		"strength": 7,
+		"rangedStrength": 11,
+		"cost": 75,
+		"requiredTech": "Construction",
+		"obsoleteTech": "Machinery",
+		"upgradesTo": "Crossbowman",
+		"attackSound": "arrow"
+	},
 ]

@@ -1,0 +1,9 @@
+[
+     // Promotion
+    {
+        "name": "Makimba Poison",
+        "uniques": [
+            "[This Unit] takes [10] damage",
+        ]
+    },
+]
