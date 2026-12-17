@@ -10,7 +10,7 @@
     {
         "name": "Makimba Poisoned",
         "uniques": [
-            "[This Unit] takes [10] damage",
+            "[This Unit] takes [10] damage <upon turn end>",
         ]
     },
 ]
