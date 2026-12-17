@@ -3,6 +3,13 @@
     {
         "name": "Makimba Poison",
         "uniques": [
+            "[Target Unit] gains the [Makimba Poisoned] status for [2] turn(s) <upon damaging a [Land] unit>"
+        ]
+    },
+
+    {
+        "name": "Makimba Poisoned",
+        "uniques": [
             "[This Unit] takes [10] damage <upon turn end>",
         ]
     },
